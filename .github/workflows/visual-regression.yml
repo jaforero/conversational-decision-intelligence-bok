@@ -35,7 +35,7 @@ jobs:
           cache: npm
 
       - name: Restore incremental semantic cache
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: .semantic-cache
           key: semantic-q8-v1-${{ runner.os }}-${{ hashFiles('docs/**/*.md', 'semantic/model.mjs') }}
