@@ -27,12 +27,12 @@ jobs:
           cache-dependency-path: requirements.lock
 
       - name: Set up Node.js for browser-local embeddings
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: "24"
 
       - name: Restore incremental semantic cache
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: .semantic-cache
           key: semantic-q8-v1-${{ runner.os }}-${{ hashFiles('docs/**/*.md', 'semantic/model.mjs') }}
